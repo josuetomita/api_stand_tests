@@ -1,10 +1,23 @@
-pytest/
-venv/
-.idea/
-.pytest_cache/
-__pycache__/
+# Virtual environment
 .venv/
+venv/
+
+# PyCharm
 .idea/
+
+# Python cache
 __pycache__/
-*.pyc
+*.py[cod]
+
+# Pytest
 .pytest_cache/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Environment variables
+.env
+
+# macOS
+.DS_Store
