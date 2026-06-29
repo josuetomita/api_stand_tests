@@ -1,3 +1,5 @@
-﻿# Pruebas para el parámetro firstName al crear un/a usuario/a en []
-- Necesitas tener instalados los paquetes pytest y request para ejecutar las pruebas.
-- Ejecuta todas las pruebas con el comando pytest.
+﻿# API Stand Tests
+
+Proyecto desarrollado durante el Bootcamp de QA Engineering de TripleTen.
+
+Autor: Josué Ramírez Tomita
